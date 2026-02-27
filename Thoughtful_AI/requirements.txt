@@ -1,0 +1,5 @@
+chainlit
+anthropic
+scikit-learn
+python-dotenv
+pytest
